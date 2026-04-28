@@ -1,0 +1,112 @@
+{
+  "version": 3,
+  "skills": {
+    "build": {
+      "source": "owainlewis/blueprint",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/owainlewis/blueprint.git",
+      "skillPath": "skills/build/SKILL.md",
+      "skillFolderHash": "758b186072bb5b82ead423b3a190403e0e74dcae",
+      "installedAt": "2026-04-23T08:21:41.264Z",
+      "updatedAt": "2026-04-23T08:21:41.264Z"
+    },
+    "commit": {
+      "source": "owainlewis/blueprint",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/owainlewis/blueprint.git",
+      "skillPath": "skills/commit/SKILL.md",
+      "skillFolderHash": "63b0f9ea7da228507a1f31434897e18f79e64b98",
+      "installedAt": "2026-04-23T08:21:41.811Z",
+      "updatedAt": "2026-04-23T08:21:41.811Z"
+    },
+    "coverage": {
+      "source": "owainlewis/blueprint",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/owainlewis/blueprint.git",
+      "skillPath": "skills/coverage/SKILL.md",
+      "skillFolderHash": "30d4fcb6d25a807c999be8386f8fd5bcf3705681",
+      "installedAt": "2026-04-23T08:21:42.326Z",
+      "updatedAt": "2026-04-23T08:21:42.326Z"
+    },
+    "debug": {
+      "source": "owainlewis/blueprint",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/owainlewis/blueprint.git",
+      "skillPath": "skills/debug/SKILL.md",
+      "skillFolderHash": "485141d93f6983a99d123dbdb4a95dc826605adb",
+      "installedAt": "2026-04-23T08:21:42.837Z",
+      "updatedAt": "2026-04-23T08:21:42.837Z"
+    },
+    "plan": {
+      "source": "owainlewis/blueprint",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/owainlewis/blueprint.git",
+      "skillPath": "skills/plan/SKILL.md",
+      "skillFolderHash": "2e305a60f12c0369b7a257bcd10fb221eadb9afc",
+      "installedAt": "2026-04-23T08:21:43.291Z",
+      "updatedAt": "2026-04-23T08:21:43.291Z"
+    },
+    "refactor": {
+      "source": "owainlewis/blueprint",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/owainlewis/blueprint.git",
+      "skillPath": "skills/refactor/SKILL.md",
+      "skillFolderHash": "70f868f7d4d87833e0d0a4cba8c85060c00991f5",
+      "installedAt": "2026-04-23T08:21:43.756Z",
+      "updatedAt": "2026-04-23T08:21:43.756Z"
+    },
+    "review": {
+      "source": "owainlewis/blueprint",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/owainlewis/blueprint.git",
+      "skillPath": "skills/review/SKILL.md",
+      "skillFolderHash": "1f5408c5fcdd02848aa5fb17967766d59a815a3b",
+      "installedAt": "2026-04-23T08:21:44.296Z",
+      "updatedAt": "2026-04-23T08:21:44.296Z"
+    },
+    "spec": {
+      "source": "owainlewis/blueprint",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/owainlewis/blueprint.git",
+      "skillPath": "skills/spec/SKILL.md",
+      "skillFolderHash": "9b448c74e82a3ffba758efbf60f2a2f0a2f60b5c",
+      "installedAt": "2026-04-23T08:21:44.734Z",
+      "updatedAt": "2026-04-23T08:21:44.734Z"
+    },
+    "tdd": {
+      "source": "owainlewis/blueprint",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/owainlewis/blueprint.git",
+      "skillPath": "skills/tdd/SKILL.md",
+      "skillFolderHash": "048c35c572be1bb65000db0b87c02b7baff344d4",
+      "installedAt": "2026-04-23T08:21:45.182Z",
+      "updatedAt": "2026-04-23T08:21:45.182Z"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "skillFolderHash": "3013fdeb8a11b10b1eb795ec3ae8bfca38f7c26d",
+      "installedAt": "2026-04-23T08:21:53.654Z",
+      "updatedAt": "2026-04-23T08:21:53.654Z"
+    }
+  },
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "antigravity",
+    "cline",
+    "codex",
+    "cursor",
+    "deepagents",
+    "firebender",
+    "gemini-cli",
+    "github-copilot",
+    "kimi-cli",
+    "opencode",
+    "warp"
+  ]
+}
